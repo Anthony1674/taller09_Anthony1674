@@ -42,7 +42,7 @@ public class Ejercicio {
                contador = contador + 1;
             }
         }
-
+     
         System.out.println("\nLISTADO DE MARCAS REGISTRADAS");
 
         for (int i = 0; i < cantidad; i++) {
